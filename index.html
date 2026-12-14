@@ -9,74 +9,120 @@
 </head>
 
 <body>
-    
+
     <nav>
         <div class="logo">IG.</div>
         <ul>
-            <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
     <header id="home">
         <h1>Hey! My name is Ivan Gopei.</h1>
-        <h2>Software Engineer | AI & Machine Learning</h2>
-        <p>I build smart, efficient backend systems and AI agents. Currently preparing for my Software Development Internship at VGM Group.</p>
-        <a href="#contact" class="btn">Let's Connect</a>
+        <h2>Software Engineer | Backend & AI</h2>
+        <p>I like building backend systems and stuff that actually helps people get their work done. Right now I'm a CS student at Wartburg and working part-time as a developer at VGM Group.</p>
+        <div class="buttons">
+            <a href="#projects" class="btn">See my projects</a>
+            <a href="resume.pdf" class="btn btn-outline" target="_blank">Resume</a>
+        </div>
     </header>
 
     <section id="about">
         <h2>About Me</h2>
-        <p>I'm a Computer Science sophomore at Wartburg College who is heavily focused on Python and AI. Long before I decided to break into tech, I actually spent years in art school. Having that designer's eye means I care just as much about building clean, intuitive architectures as I do about the heavy backend logic.</p>
-        <p>When I'm not optimizing machine learning models, you can usually find me playing soccer, hitting the volleyball court, or optimizing trade routes in Conflict of Nations.</p>
+        <p>I'm a Computer Science junior at Wartburg College (graduating May 2028). I started at NIACC and transferred to Wartburg. Most of what I enjoy is on the backend side: APIs, databases, and connecting apps to AI.</p>
+        <p>Before tech I spent years in art school, so I still care a lot about things looking clean and being easy to use. Outside of coding I play soccer and volleyball.</p>
     </section>
 
     <section id="projects">
-        <h2>Experience & Projects</h2>
+        <h2>Projects</h2>
 
-        <div class="project-card">
-            <h3>Incoming Software Development Intern</h3>
-            <p><strong>VGM Group, Inc. | Summer 2026</strong></p>
-            <p>Joining the Corporate IT team to assist with enterprise software development and engineering workflows.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>IT Support Specialist Intern</h3>
-            <p><strong>Zip's AW Direct | May 2024 - April 2025</strong></p>
-            <p>● Fixed 10+ hardware and software problems every week for staff and the IT department.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>UI/UX Intern</h3>
-            <p><strong>MVI Group GmbH | January 2023 - March 2023</strong></p>
-            <p>Joining the Corporate IT team to assist with enterprise software development and engineering workflows.</p>
+        <div class="project-card featured">
+            <img src="images/atlas.png" alt="Atlas clients page showing clients grouped by visa program">
+            <h3>Atlas - Visa Case Management Portal</h3>
+            <p class="stack">React, TypeScript, Python (FastAPI), PostgreSQL, GitHub Actions, Vercel, Render</p>
+            <p>Atlas is a web app for keeping track of work visa cases (H-2A, H-2B, EB-3) for businesses and individuals. I got the idea from my dad, who works with business clients on these programs and was keeping everything in spreadsheets and emails. Atlas puts clients, contacts, tasks, follow-ups and documents in one place.</p>
+            <p>It's the kind of work I like most: a backend and database behind a real problem for real people. The client info is sensitive, so I made security a big part of it from the start, with logins, hashed passwords and checks on every uploaded file.</p>
+            <p>I built it like a real team would. I planned the work in Jira, used a branch for every feature, and wrote 180+ automated tests. GitHub Actions runs the tests on every change and only deploys when everything passes. It's pretty much the same workflow I use at my job at VGM.</p>
+            <p class="links">
+                <a href="https://atlas-pearl-five-58.vercel.app" target="_blank">Live demo</a>
+                <a href="https://github.com/Ivangopei/atlas-new" target="_blank">GitHub</a>
+            </p>
+            <p class="note">Demo login: demo@atlas.test / AtlasDemo2026! (first load can take a minute while the server wakes up)</p>
         </div>
 
         <div class="project-card">
             <h3>Private Research Agent</h3>
-            <p>Engineered a local, automated web research agent using Python and Llama 3, streamlining data gathering and analysis without relying on third-party APIs.</p>
+            <p class="stack">Python, Streamlit, Llama 3.2</p>
+            <p>A research tool that runs a language model locally to summarize web pages, so nothing gets sent to an outside service. It can export the results as a PDF.</p>
         </div>
 
         <div class="project-card">
             <h3>AI Digit Recognizer</h3>
-            <p>Developed a machine learning model using TensorFlow and Python to accurately identify handwritten digits, with plans to adapt it into an interactive educational tool for kids.</p>
+            <p class="stack">Python, TensorFlow, Streamlit</p>
+            <p>A model that recognizes handwritten digits, with a small web page where you draw a number and it guesses what it is.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+
+        <div class="project-card">
+            <h3>Software Developer (part-time) / Software Development Intern</h3>
+            <p class="stack">VGM Group, Inc. | Waterloo, IA | May 2026 - Present</p>
+            <p>Built a server that lets an AI assistant search company data in Elasticsearch and SQL Server, so staff can find client info by just asking instead of looking it up by hand. Also fixed login problems between internal services using Azure Managed Identity. Stayed on part-time after the internship.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>IT Support Specialist</h3>
+            <p class="stack">Zip's AW Direct | New Hampton, IA | May 2024 - Apr. 2025</p>
+            <p>Fixed 10+ hardware and software problems every week for staff and the IT department. Also took and edited photos of the company's trucks for social media.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>UI/UX Design Intern</h3>
+            <p class="stack">MVI Group GmbH | Wolfsburg, Germany | Jan. 2023 - Mar. 2023</p>
+            <p>Designed Figma layouts for an interface the team used to spot manufacturing errors.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div>
+                <h3>Languages</h3>
+                <p>Python, TypeScript, JavaScript, C#, SQL, Java, C++, HTML/CSS</p>
+            </div>
+            <div>
+                <h3>Frameworks</h3>
+                <p>React, FastAPI, .NET, Vue.js, Node.js, Streamlit</p>
+            </div>
+            <div>
+                <h3>Databases & Data</h3>
+                <p>PostgreSQL, SQL Server, Elasticsearch, pandas, TensorFlow</p>
+            </div>
+            <div>
+                <h3>Cloud & Tools</h3>
+                <p>Azure, Azure DevOps, GitHub Actions, Docker, Git, Vercel, Render, Jira, Figma</p>
+            </div>
         </div>
     </section>
 
     <section id="contact">
         <h2>Get In Touch</h2>
-        <p>Always open to talking about AI, backend engineering, or whatever else is going on. Drop me a message!</p>
+        <p>Always open to talking about backend stuff, AI, or whatever else. Feel free to reach out!</p>
         <ul>
-            <li>Email: ivan.gopei@wartburg.edu</li>
-            <li>LinkedIn: linkedin.com/in/ivangopei</li>
-            <li>GitHub: github.com/Ivangopei</li>
+            <li>Email: <a href="mailto:ivan.gopei@wartburg.edu">ivan.gopei@wartburg.edu</a></li>
+            <li>LinkedIn: <a href="https://linkedin.com/in/ivangopei" target="_blank">linkedin.com/in/ivangopei</a></li>
+            <li>GitHub: <a href="https://github.com/Ivangopei" target="_blank">github.com/Ivangopei</a></li>
         </ul>
     </section>
 
     <footer>
-        <p>&copy; 2026 Ivan Gopei. Built by hand, hosted on AWS.</p>
+        <p>&copy; 2026 Ivan Gopei</p>
     </footer>
 
 </body>
